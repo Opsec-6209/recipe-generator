@@ -20,7 +20,7 @@ Turn your available ingredients into delicious recipes with a single click.
 
 ```bash
 # Clone the repo
-git clone https://github.com/ahmad123112/recipe-generator.git
+git clone https://github.com/Opsec-6209/recipe-generator.git
 cd recipe-generator
 
 # Install dependencies
